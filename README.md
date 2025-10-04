@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hey, I'm Pedro 👋
 
-<!--
-**pedroalves80/pedroalves80** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer @ **FanDuel** by day — homelab tinkerer, bot maker, and automation nerd by night.  
+I like clean UIs, reliable APIs, and systems that heal themselves (eventually).
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 What I'm into
+- Building **bots** that actually work (most of the time)
+- Automating my **homelab** — Pi-hole, Kubernetes, dashboards, backups, all the fun chaos
+- Experimenting with **React**, **TypeScript**, **Go** and **much more**
+- Capturing moments with my **Canon EOS M5** and **DJI Mini**
+
+---
+
+### ⚡ Tech Stack
+`TypeScript` • `React` • `Remix` • `Go` • `Node.js`  
+`Docker` • `Kubernetes` • `Ansible` • `Linux (Pop!_OS)`  
+
+---
+
+### 💬 Let's Connect
+- 💼 [LinkedIn](https://www.linkedin.com/in/pedro-alves-6670b31ba/)
+- 📸 [Instagram](https://instagram.com/pedro_alves_80)
+
+---
+
+> “If it works on my homelab, it’s basically production.”
+
